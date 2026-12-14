@@ -473,3 +473,48 @@ figcaption
       width: 42.9%
     &:nth-child(3)
       width: 34.9%
+
+//- Tabla 8 (02DW, pag. 2): 22,2 / 37,9 / 39,8.
+.tabla--3col-c
+  th, td
+    &:nth-child(1)
+      width: 22.2%
+    &:nth-child(2)
+      width: 37.9%
+    &:nth-child(3)
+      width: 39.8%
+
+//- BANDA DECORATIVA del 5.4: el XD dibuja un panel de 1328x394 #EEFFDB con dos franjas en
+//- degradado arriba y abajo que se SALEN de la tarjeta de contenido (1328 contra 1228). El
+//- fondo es el grupo exportado del XD y el bloque se sale con `margin-inline`.
+.banda-firmware
+  background-image: url(../assets/curso/temas/t5/banda-1.png)
+  background-repeat: no-repeat
+  background-size: cover
+  background-position: center
+  margin-inline: -6.2rem !important
+  //- el contenido vuelve al ancho de la tarjeta (1228): el XD lo arranca en x=186, sin margen
+  //- propio, asi que el envoltorio solo lleva padding VERTICAL.
+  > div
+    margin-inline: 6.2rem
+  @media screen and (max-width: $bp-max-md)
+    margin-inline: 0 !important
+    > div
+      margin-inline: 0
+
+//- Lista numerada con cuadro: el XD pone el numero en un cuadro #FEB241 y separa cada item con
+//- una linea fina.
+.lista-ol--cuadro-cf15
+  li
+    display: flex
+    border-bottom: solid 1px $color-sistema-f
+    padding-bottom: 10px
+    margin-bottom: 10px
+    > div
+      flex: 0 0 auto
+    > p
+      flex: 1
+  .lista-ol--cuadro__vineta
+    background-color: $color-acento-contenido
+    span
+      color: $color-sistema-texto
