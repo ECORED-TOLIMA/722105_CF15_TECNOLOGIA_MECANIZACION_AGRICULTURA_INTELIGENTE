@@ -73,7 +73,7 @@
 
     p(data-aos="fade-down") A continuación, se relaciona la secuencia que corresponde a una aplicación de cobertura continua con boquillas del mismo tipo y tamaño, instaladas a intervalos regulares. La prueba de descarga se realiza con agua limpia, con el equipo previamente inspeccionado y siguiendo las indicaciones del fabricante:
 
-    .row.align-items-center.mt-4(data-aos="fade-down")
+    .row.align-items-center.justify-content-center.mt-4(data-aos="fade-down")
       .col-lg-6.mb-4.mb-lg-0
         LineaTiempoD.linea-tiempo-d--cf15.color-acento-botones
           .row(numero="1" titulo="Definir el volumen objetivo y medir la separación entre boquillas")
@@ -94,7 +94,7 @@
           .row(numero="5" titulo="Repetir la prueba y registrar los ajustes")
             .col-12
               p.mb-0 Después de corregir una falla o cambiar un parámetro, se mide nuevamente la descarga. Se registran la velocidad, la separación, el tipo de boquilla, la presión y los caudales obtenidos para reproducir la configuración durante la labor.
-      .col-lg-6.d-none.d-lg-block
+      .col-lg-4.d-none.d-lg-block
         figure
           img(src="@/assets/curso/temas/t4/ilustracion-1.png" style="width: 396px").m-auto
 
