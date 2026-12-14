@@ -157,7 +157,8 @@
           h5 Figura 3.
           span Inspección de la conexión de una aspersora de espalda
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t2/figura-3-movil.png" alt="Figura 3. Inspección de la conexión de una aspersora de espalda, que muestra a una trabajadora agrícola con guantes y gafas de protección revisando la unión de la manguera con la lanza. El depósito de la aspersora está cerrado y apoyado sobre una mesa.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t2/figura-3.png" alt="Figura 3. Inspección de la conexión de una aspersora de espalda, que muestra a una trabajadora agrícola con guantes y gafas de protección revisando la unión de la manguera con la lanza. El depósito de la aspersora está cerrado y apoyado sobre una mesa.").w-100
 
     p.mt-4(data-aos="fade-down") Durante la aplicación, la técnica depende de cómo se dirige la aspersión. Con una lanza manual, se procura mantener una distancia y un movimiento regulares respecto de la superficie objetivo. Con una barra, se conservan la altura y la velocidad previstas en la calibración, además de la separación entre pasadas. En ambos casos, la regularidad del movimiento ayuda a evitar vacíos y traslapes excesivos.
@@ -193,19 +194,8 @@
             .tarjeta.color-primario.p-3(x="70.6%" y="36.6%" numero="+")
               .h5.mb-2 Inducción de aire
               p.mb-0 Incorpora aire al flujo y suele generar gotas más gruesas que una boquilla convencional comparable, dentro de las condiciones de trabajo del modelo. Se considera cuando se busca reducir la proporción de gotas finas susceptibles a la deriva y se puede mantener la cobertura requerida.
-          figure
-            img(src="@/assets/curso/temas/t2/infografia-1.png").w-100.d-block.d-md-none
-          .d-md-none
-            p
-              b Abanico plano.
-              |  Forma una lámina de aspersión que se abre lateralmente. Es común en equipos de barras. En aplicaciones de cobertura continua, la altura y la separación entre boquillas se ajustan para que los patrones se superpongan de forma controlada.
-            p
-              b Cono hueco.
-              |  Concentra la descarga en el perímetro de un cono. Se utiliza en determinadas aplicaciones dirigidas al follaje y es frecuente en equipos asistidos por aire. La elección depende de la cobertura requerida y de las condiciones de uso del producto.
-            p.mb-0
-              b Inducción de aire.
-              |  Incorpora aire al flujo y suele generar gotas más gruesas que una boquilla convencional comparable, dentro de las condiciones de trabajo del modelo. Se considera cuando se busca reducir la proporción de gotas finas susceptibles a la deriva y se puede mantener la cobertura requerida.
-
+          figure.d-md-none
+            img(src="@/assets/curso/temas/t2/infografia-1-movil.png" alt="Infografía de tres tipos de boquilla sobre un cultivo de café: abanico plano, cono hueco e inducción de aire. Cada tipo aparece señalado sobre su patrón de aspersión y acompañado de su descripción.").w-100
     p.mt-4(data-aos="fade-down") Al comparar modelos, se revisa primero la etiqueta del producto y luego la ficha técnica de la boquilla. El patrón indica cómo se reparte el líquido. El caudal expresa cuánto descarga la boquilla en un tiempo determinado. El tamaño de gota y el rango de presión permiten valorar si esa descarga puede lograr la cobertura prevista en las condiciones de la labor. La decisión se toma considerando el conjunto de estos datos.
 
     Separador

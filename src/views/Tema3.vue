@@ -74,7 +74,8 @@
           h5 Figura 4.
           span Medición del pH del agua antes de preparar la mezcla
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t3/figura-4-movil.png" alt="Figura 4. Medición del pH del agua antes de preparar la mezcla, que muestra a una trabajadora agrícola introduciendo la sonda de un medidor portátil en un recipiente con agua. Sobre la mesa se aprecian un frasco de muestra y un cuaderno de registro.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t3/figura-4.png" alt="Figura 4. Medición del pH del agua antes de preparar la mezcla, que muestra a una trabajadora agrícola introduciendo la sonda de un medidor portátil en un recipiente con agua. Sobre la mesa se aprecian un frasco de muestra y un cuaderno de registro.").w-100
 
     Separador
@@ -99,7 +100,8 @@
           h5 Figura 5.
           span Medición del viento antes de la aplicación
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t3/figura-5-movil.png" alt="Figura 5. Medición del viento antes de la aplicación, que muestra a una trabajadora agrícola sosteniendo un anemómetro portátil junto a un cultivo de café. Al fondo se aprecia una manga de viento que señala el sentido en que se mueve el aire.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t3/figura-5.png" alt="Figura 5. Medición del viento antes de la aplicación, que muestra a una trabajadora agrícola sosteniendo un anemómetro portátil junto a un cultivo de café. Al fondo se aprecia una manga de viento que señala el sentido en que se mueve el aire.").w-100
 
     Separador

@@ -106,7 +106,8 @@
           h5 Figura 6.
           span Medición del caudal de una boquilla en una aspersora de barras
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t4/figura-6-movil.png" alt="Figura 6. Medición del caudal de una boquilla en una aspersora de barras, que muestra a una trabajadora agrícola con un cronómetro junto a una aspersora de barras estacionaria. Debajo de una boquilla, un recipiente graduado recoge el agua de la prueba.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t4/figura-6.png" alt="Figura 6. Medición del caudal de una boquilla en una aspersora de barras, que muestra a una trabajadora agrícola con un cronómetro junto a una aspersora de barras estacionaria. Debajo de una boquilla, un recipiente graduado recoge el agua de la prueba.").w-100
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
@@ -301,7 +302,8 @@
           h5 Figura 7.
           span Pesaje del fertilizante granulado durante la calibración
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t4/figura-7-movil.png" alt="Figura 7. Pesaje del fertilizante granulado durante la calibración, que muestra a una trabajadora agrícola colocando una bandeja con fertilizante granulado sobre una balanza. Junto a la balanza hay otra bandeja y, al fondo, un tractor con una abonadora estacionada.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t4/figura-7.png" alt="Figura 7. Pesaje del fertilizante granulado durante la calibración, que muestra a una trabajadora agrícola colocando una bandeja con fertilizante granulado sobre una balanza. Junto a la balanza hay otra bandeja y, al fondo, un tractor con una abonadora estacionada.").w-100
 
     .row.justify-content-center.mt-5(data-aos="fade-down")

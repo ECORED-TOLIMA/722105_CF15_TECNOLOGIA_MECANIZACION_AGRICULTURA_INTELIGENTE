@@ -355,7 +355,8 @@
           h5 Figura 1.
           span Ajuste de los elementos de protección antes de manipular un agroinsumo
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t1/figura-1-movil.png" alt="Figura 1. Ajuste de los elementos de protección antes de manipular un agroinsumo, que muestra a una trabajadora agrícola ajustándose un guante junto a un envase cerrado en un área de trabajo cubierta y abierta por los costados. Dos rótulos señalan las gafas de protección y los guantes.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t1/figura-1.png" alt="Figura 1. Ajuste de los elementos de protección antes de manipular un agroinsumo, que muestra a una trabajadora agrícola ajustándose un guante junto a un envase cerrado en un área de trabajo cubierta y abierta por los costados. Dos rótulos señalan las gafas de protección y los guantes.").w-100
 
     Separador
@@ -400,7 +401,8 @@
           h5 Figura 2.
           span Revisión de la etiqueta y preparación de los materiales antes del mezclado
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t1/figura-2-movil.png" alt="Figura 2. Revisión de la etiqueta y preparación de los materiales antes del mezclado, que muestra a una trabajadora agrícola leyendo la etiqueta de un envase cerrado. Sobre la mesa se encuentran la ficha técnica y un recipiente medidor. Al fondo se aprecia el equipo de aplicación.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t1/figura-2.png" alt="Figura 2. Revisión de la etiqueta y preparación de los materiales antes del mezclado, que muestra a una trabajadora agrícola leyendo la etiqueta de un envase cerrado. Sobre la mesa se encuentran la ficha técnica y un recipiente medidor. Al fondo se aprecia el equipo de aplicación.").w-100
 
     .row.justify-content-center.mt-5(data-aos="fade-down")

@@ -101,39 +101,8 @@
             .tarjeta.color-primario.p-3(x="15%" y="80%" numero="+")
               .h5.mb-2 Mapa de diagnóstico
               p.mb-0 Representa cómo cambia una característica dentro del lote, como el nivel de un nutriente o el vigor del cultivo. Ayuda a identificar sectores con valores similares y a seleccionar puntos donde conviene realizar un muestreo adicional. Sus datos sirven de base para determinar si las diferencias justifican un manejo por zonas.
-          figure
-            img(src="@/assets/curso/temas/t5/infografia-1.png").w-100.d-block.d-md-none
-          .d-md-none
-            p
-              b Mapa de diagnóstico.
-              |  Representa cómo cambia una característica dentro del lote, como el nivel de un nutriente o el vigor del cultivo. Ayuda a identificar sectores con valores similares y a seleccionar puntos donde conviene realizar un muestreo adicional. Sus datos sirven de base para determinar si las diferencias justifican un manejo por zonas.
-            p
-              b Mapa de prescripción.
-              |  Asigna una dosis de agroinsumo a cada zona a partir del diagnóstico y de la recomendación agronómica. El archivo se carga en la terminal para que el controlador relacione la posición del equipo con la dosis correspondiente. Así, dos sectores con diferentes necesidades de fertilización pueden recibir cantidades distintas por hectárea.
-            p.mb-0
-              b Sensores en campo.
-              |  Registran características del suelo o del cultivo mientras el equipo avanza. El sistema interpreta cada lectura mediante una regla previamente configurada y la convierte en una dosis. Para que el ajuste responda a la necesidad del cultivo, la regla debe relacionar la característica medida con el insumo que se va a aplicar.
-
-    .row.justify-content-center.mt-4(data-aos="fade-down")
-      .col-lg-10
-        .row.mx-0
-          .col-lg-5.px-0
-            img(src="@/assets/curso/temas/t5/ilustracion-2.png").w-100
-          .col-lg-7.bg-7.p-4
-            .etiqueta-acento.mb-3
-              p.mb-0
-                b Ejemplo aplicado sobre distribución del fertilizante por zonas
-            p.mb-0 Un lote de 5 ha presenta dos zonas con recomendaciones diferentes para un mismo fertilizante. La zona A comprende 2 ha y tiene una dosis prevista de 100 kg/ha, mientras que la zona B comprende 3 ha y requiere 150 kg/ha. Con estas recomendaciones se calculan 200 kg para la zona A y 450 kg para la zona B, para un total de 650 kg.
-
-    .row.justify-content-center.mt-4(data-aos="fade-down")
-      .col-lg-10
-        p.mb-0 Una dosis fija de 130 kg/ha también consumiría 650 kg en todo el lote, aunque entregaría 30 kg/ha más de lo previsto en la zona A y 20 kg/ha menos en la zona B. El ejemplo muestra por qué la cantidad total utilizada y su distribución dentro del lote deben verificarse por separado.
-
-    Separador
-
-    #t_5_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
-      h2 5.3. Concepto, tipos y componentes de los sistemas de dosificación a tasa variable
-
+          figure.d-md-none
+            img(src="@/assets/curso/temas/t5/infografia-1-movil.png" alt="Infografía de los recursos que permiten dosificar según la variabilidad espacial: mapa de diagnóstico, mapa de prescripción y sensores en campo, señalados sobre la representación de un lote y acompañados de su descripción.").w-100
     p.mt-4(data-aos="fade-down") Un sistema de dosificación a tasa variable combina datos del lote o del cultivo con un mecanismo capaz de modificar la descarga durante el recorrido. En un sistema basado en mapas, el controlador relaciona la posición del equipo con la zona del mapa de prescripción y solicita la dosis asignada. En un sistema basado en sensores, utiliza mediciones tomadas en campo para determinar la dosis en el momento. Los sistemas combinados emplean ambas fuentes de información.
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
@@ -167,7 +136,8 @@
           h5 Figura 8.
           span Consulta del mapa de prescripción en la terminal del tractor
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t5/figura-8-movil.png" alt="Figura 8. Consulta del mapa de prescripción en la terminal del tractor, que muestra a una trabajadora agrícola consultando una pantalla con el mapa de un lote dividido en tres zonas. En el mapa aparece un símbolo que representa la posición del tractor y, detrás de la cabina, se encuentra una abonadora.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t5/figura-8.png" alt="Figura 8. Consulta del mapa de prescripción en la terminal del tractor, que muestra a una trabajadora agrícola consultando una pantalla con el mapa de un lote dividido en tres zonas. En el mapa aparece un símbolo que representa la posición del tractor y, detrás de la cabina, se encuentra una abonadora.").w-100
 
     Separador

@@ -105,7 +105,8 @@
           h5 Figura 11.
           span Comparación de tarjetas hidrosensibles para analizar una diferencia de cobertura
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t7/figura-11-movil.png" alt="Figura 11. Comparación de tarjetas hidrosensibles para analizar una diferencia de cobertura, que muestra a una trabajadora señalando una tarjeta con pocos impactos sobre una mesa. A su lado hay otra tarjeta con más impactos y un compañero registra la comparación.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t7/figura-11.png" alt="Figura 11. Comparación de tarjetas hidrosensibles para analizar una diferencia de cobertura, que muestra a una trabajadora señalando una tarjeta con pocos impactos sobre una mesa. A su lado hay otra tarjeta con más impactos y un compañero registra la comparación.").w-100
 
     Separador
@@ -320,7 +321,8 @@
           h5 Figura 12.
           span Registro de la aplicación y consulta del recorrido en el lote
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t7/figura-12-movil.png" alt="Figura 12. Registro de la aplicación y consulta del recorrido en el lote, que muestra a una trabajadora diligenciando un formato de campo junto a una tableta. La pantalla presenta el contorno del lote y las líneas del recorrido.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t7/figura-12.png" alt="Figura 12. Registro de la aplicación y consulta del recorrido en el lote, que muestra a una trabajadora diligenciando un formato de campo junto a una tableta. La pantalla presenta el contorno del lote y las líneas del recorrido.").w-100
 
     .row.justify-content-center.mt-5(data-aos="fade-down")

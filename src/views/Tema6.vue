@@ -73,7 +73,8 @@
           h5 Figura 9.
           span Ubicación de tarjetas hidrosensibles en el follaje
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t6/figura-9-movil.png" alt="Figura 9. Ubicación de tarjetas hidrosensibles en el follaje, que muestra a una trabajadora agrícola fijando una tarjeta amarilla a un soporte junto a un cafeto. Otras dos tarjetas están instaladas a diferente altura entre las ramas.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t6/figura-9.png" alt="Figura 9. Ubicación de tarjetas hidrosensibles en el follaje, que muestra a una trabajadora agrícola fijando una tarjeta amarilla a un soporte junto a un cafeto. Otras dos tarjetas están instaladas a diferente altura entre las ramas.").w-100
 
     p.mt-4(data-aos="fade-down") Complementando lo anterior, la siguiente tabla relaciona los datos que se pueden obtener de las tarjetas con la información que aportan. Cada resultado se interpreta según la ubicación de la muestra y las condiciones de la prueba:
@@ -213,7 +214,8 @@
           h5 Figura 10.
           span Evaluación de la distribución transversal en un banco de patrones
         figure
-          .bg-3.marco-figura
+          img(src="@/assets/curso/temas/t6/figura-10-movil.png" alt="Figura 10. Evaluación de la distribución transversal en un banco de patrones, que muestra a una trabajadora registrando los niveles de agua recogidos bajo una barra con boquillas. Los canales inclinados de la mesa conducen el agua hacia recipientes individuales.").w-100.d-block.d-md-none
+          .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t6/figura-10.png" alt="Figura 10. Evaluación de la distribución transversal en un banco de patrones, que muestra a una trabajadora registrando los niveles de agua recogidos bajo una barra con boquillas. Los canales inclinados de la mesa conducen el agua hacia recipientes individuales.").w-100
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
