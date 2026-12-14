@@ -445,3 +445,31 @@ figcaption
 .tarjeta-avatar
   > .tarjeta
     width: 100%
+
+//- Caja de FORMULA: rect blanco de 708x78 con radio 21 y un borde de 1 px del primario
+//- (pag. 1 del 02DW, y=4338). El texto va centrado y en negrilla.
+.formula
+  background-color: $white
+  border: solid 1px $color-primario
+  border-radius: 21px
+  padding: 16px 24px
+  text-align: center
+
+//- La barra del «Ejemplo aplicado» no siempre es verde oscura: en el 4.2 el XD la pinta
+//- #FEB241 con el texto oscuro.
+.etiqueta-acento
+  display: inline-block
+  background-color: $color-acento-contenido
+  padding: 4px 12px
+  p, b
+    font-size: 1.125em
+
+//- Tabla 6 (02DW, pag. 1): 22,2 / 42,9 / 34,9.
+.tabla--3col-b
+  th, td
+    &:nth-child(1)
+      width: 22.2%
+    &:nth-child(2)
+      width: 42.9%
+    &:nth-child(3)
+      width: 34.9%
