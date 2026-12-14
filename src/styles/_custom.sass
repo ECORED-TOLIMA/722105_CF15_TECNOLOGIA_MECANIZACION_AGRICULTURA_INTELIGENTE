@@ -518,3 +518,55 @@ figcaption
     background-color: $color-acento-contenido
     span
       color: $color-sistema-texto
+
+//- Tablas del tema 6 (02DW, pag. 3), medidas en los divisores del PDF.
+.tabla--3col-d
+  th, td
+    &:nth-child(1)
+      width: 22.2%
+    &:nth-child(2)
+      width: 34.6%
+    &:nth-child(3)
+      width: 43.2%
+.tabla--3col-e
+  th, td
+    &:nth-child(1)
+      width: 22.2%
+    &:nth-child(2)
+      width: 31%
+    &:nth-child(3)
+      width: 46.7%
+.tabla--3col-f
+  th, td
+    &:nth-child(1)
+      width: 23.8%
+    &:nth-child(2)
+      width: 42.3%
+    &:nth-child(3)
+      width: 33.9%
+
+//- TARJETA CON HOVER del 6.6. El XD dibuja dos tarjetas en reposo (#E8D5D5, con el aro del
+//- icono en #982C03) y la tercera en el estado :hover (#FFE8CE, aro #FEB241). Los dos iconos
+//- van APILADOS en el mismo `figure` y se cruzan con `opacity`: asi no hay salto de layout ni
+//- una segunda peticion.
+.tarjeta--boton-cf15
+  background-color: $color-acento-botones-vc
+  border-radius: 20px
+  transition: background-color .3s ease-in-out
+  &:hover
+    background-color: $color-acento-contenido-vc
+    .icono-doble__normal
+      opacity: 0
+    .icono-doble__hover
+      opacity: 1
+
+.icono-doble
+  position: relative
+  margin: 0
+  &__hover
+    position: absolute
+    top: 0
+    left: 0
+    opacity: 0
+  &__normal, &__hover
+    transition: opacity .3s ease-in-out
