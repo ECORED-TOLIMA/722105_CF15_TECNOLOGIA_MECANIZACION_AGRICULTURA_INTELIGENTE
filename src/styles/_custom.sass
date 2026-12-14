@@ -570,3 +570,55 @@ figcaption
     opacity: 0
   &__normal, &__hover
     transition: opacity .3s ease-in-out
+
+//- Tabla 12 (02DW, pag. 4): 14,7 / 28,9 / 34,9 / 21,6. El divisor central no se ve en el
+//- cuerpo; sale de los bordes de los bloques de texto de cada columna.
+.tabla--4col-c
+  th, td
+    &:nth-child(1)
+      width: 14.7%
+    &:nth-child(2)
+      width: 28.9%
+    &:nth-child(3)
+      width: 34.9%
+    &:nth-child(4)
+      width: 21.6%
+
+//- TARJETA CON BORDE DE COLOR Y BADGE DE LETRA (7.1). No existe en el kit: el XD dibuja un
+//- rect SIN relleno de 261x335 con radio 20 y un borde de 3 px, y un circulo de 62 con la
+//- letra montado sobre el borde izquierdo, 26 px por debajo del borde superior.
+.tarjeta--letra
+  position: relative
+  display: flow-root
+  border-radius: 20px
+  border: solid 3px $color-primario
+  padding-top: 56px !important
+  &__badge
+    position: absolute
+    top: 26px
+    left: -31px
+    width: 62px
+    height: 62px
+    border-radius: 50%
+    display: flex
+    align-items: center
+    justify-content: center
+    font-size: 1.25em
+    font-weight: $base-black-font-weight
+    background-color: $color-primario
+  &.tarjeta--letra-1
+    border-color: $color-primario
+    .tarjeta--letra__badge
+      background-color: $color-primario
+  &.tarjeta--letra-2
+    border-color: $color-secundario
+    .tarjeta--letra__badge
+      background-color: $color-secundario
+  &.tarjeta--letra-3
+    border-color: $color-acento-contenido
+    .tarjeta--letra__badge
+      background-color: $color-acento-contenido
+  &.tarjeta--letra-4
+    border-color: $color-terciario
+    .tarjeta--letra__badge
+      background-color: $color-terciario
