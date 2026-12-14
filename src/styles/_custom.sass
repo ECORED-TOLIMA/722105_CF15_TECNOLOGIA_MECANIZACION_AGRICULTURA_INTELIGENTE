@@ -85,6 +85,74 @@ figcaption
 /**************************************************************/
 /***CUSTOM STYLES***/
 /**************************************************************/
+
+//- El cuerpo de un `.cajon` es la VARIABLE CLARA del color de su pestana, la que la hoja de
+//- paleta del XD escribe al lado de cada swatch; el kit lo calcula con `color.adjust` y da un
+//- tono parecido que no es el del diseno. Y la pestana del XD mide 25x9, no 25x10.
+.cajon
+  &:before
+    height: 9px
+  &.color-primario
+    background-color: $color-primario-vc
+  &.color-secundario
+    background-color: $color-secundario-vc
+  &.color-acento-contenido
+    background-color: $color-acento-contenido-vc
+  &.color-acento-botones
+    background-color: $color-acento-botones-vc
+
+//- Bloques de color planos. Una clase por PAR (relleno, radio) leido del rect del XD.
+.bg-1
+  background-color: $color-acento-contenido-v   //- #FFC96D
+.bg-2
+  background-color: $color-primario-v           //- #C2F6A0
+.bg-3
+  background-color: $color-primario-vc          //- #EEFFDB
+.bg-4
+  background-color: $color-secundario-vc        //- #F8EDD3
+.bg-5
+  background-color: $color-secundario-v         //- #E9D2A7
+.bg-6
+  background-color: $color-acento-botones-vc    //- #E8D5D5
+.bg-7
+  background-color: $color-acento-contenido-vc  //- #FFE8CE
+.bg-8
+  background-color: $color-terciario            //- #FFA698
+.bg-9
+  background-color: $color-acento-contenido     //- #FEB241
+.bg-10
+  background-color: $color-primario             //- #A0E57E
+
+//- Radios sueltos: el `r` sale del rect del XD, no se redondea a granel.
+.r-5
+  border-radius: 5px
+.r-7
+  border-radius: 7px
+.r-10
+  border-radius: 10px
+.r-18
+  border-radius: 18px
+.r-20
+  border-radius: 20px
+.r-26
+  border-radius: 26px
+
+//- `.bloque-texto-g` sobre el verde oscuro de la paleta (#1A5307), que no es ninguno de los
+//- cuatro colores con modificador del kit.
+.bloque-texto-g--oscuro
+  background-color: $color-primario-vo
+  //- La tarjeta de texto es BLANCA (el rect `BG` del XD): el kit la deja en `rgba($white,.95)`.
+  //- El 60 % del kit SI es el del diseno: la tarjeta mide 685 sobre la caja de contenido del
+  //- bloque (1228 menos el `p-md-5`), y con el `p-4` de dentro el parrafo rompe a los 636 px
+  //- que marca el `frame.width` del XD. Medirlo sobre los 1228 daba 55,8 % y lo estrechaba.
+  .bloque-texto-g__texto
+    background-color: $white
+
+//- El kit separa los `li` 10 px; el XD los deja a la interlinea, sin separacion.
+.lista-ul--compacta
+  li
+    margin-bottom: 0
+
 .p-full-width
   padding: 3rem 3.5rem!important;
 .bg-full-width
