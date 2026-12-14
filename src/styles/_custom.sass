@@ -332,22 +332,23 @@ figcaption
 .tarjeta--container
   overflow: hidden
   border-radius: 20px
-  //- Y las tarjetas NO miden lo mismo: se miden los rects del XD, no se asume un reparto igual.
-  //- Fila de 4 del 1.1 (pag. 3, y=1357): 299 / 315 / 315 / 301 sobre 1230.
-  //- Fila de 3 del 1.4 (y=6878):        405 / 419 / 405 sobre 1229.
-  @media screen and (min-width: $bp-min-md)
-    &--4 > div
-      &:nth-child(1)
-        flex: 0 0 24.3%
-      &:nth-child(2), &:nth-child(3)
-        flex: 0 0 25.6%
-      &:nth-child(4)
-        flex: 0 0 24.5%
-    &--3 > div
-      &:nth-child(1), &:nth-child(3)
-        flex: 0 0 33%
-      &:nth-child(2)
-        flex: 0 0 34%
+
+//- Y las tarjetas NO miden lo mismo: se miden los rects del XD, no se asume un reparto igual.
+//- Fila de 4 (pag. 3, y=1357): 299 / 315 / 315 / 301 sobre 1230.
+//- Fila de 3 (pag. 3, y=6878): 405 / 419 / 405 sobre 1229.
+@media screen and (min-width: $bp-min-md)
+  .tarjeta--container--4 > div
+    &:nth-child(1)
+      flex: 0 0 24.3%
+    &:nth-child(2), &:nth-child(3)
+      flex: 0 0 25.6%
+    &:nth-child(4)
+      flex: 0 0 24.5%
+  .tarjeta--container--3 > div
+    &:nth-child(1), &:nth-child(3)
+      flex: 0 0 33%
+    &:nth-child(2)
+      flex: 0 0 34%
 
 //- BLOQUE «EJEMPLO APLICADO» (se repite en casi todos los temas). Medido en el XD (pag. 3,
 //- y=7451): ilustracion de 394 y panel de 629 sobre los 1020 de la columna, o sea 38,6 % y

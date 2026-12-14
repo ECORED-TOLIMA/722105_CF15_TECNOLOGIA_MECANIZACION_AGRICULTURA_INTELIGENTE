@@ -183,7 +183,7 @@
           ImagenInfografica.imagen-infografica--cf15.color-acento-botones.d-none.d-md-block
             template(v-slot:imagen)
               figure
-                img(src="@/assets/curso/temas/t2/infografia-1.png").w-100
+                img(src="@/assets/curso/temas/t2/infografia-1.png").w-100.d-none.d-md-block
             .tarjeta.color-primario.p-3(x="15.6%" y="15.5%" numero="+")
               .h5.mb-2 Abanico plano
               p.mb-0 Forma una lámina de aspersión que se abre lateralmente. Es común en equipos de barras. En aplicaciones de cobertura continua, la altura y la separación entre boquillas se ajustan para que los patrones se superpongan de forma controlada.
@@ -193,8 +193,8 @@
             .tarjeta.color-primario.p-3(x="70.6%" y="36.6%" numero="+")
               .h5.mb-2 Inducción de aire
               p.mb-0 Incorpora aire al flujo y suele generar gotas más gruesas que una boquilla convencional comparable, dentro de las condiciones de trabajo del modelo. Se considera cuando se busca reducir la proporción de gotas finas susceptibles a la deriva y se puede mantener la cobertura requerida.
-          figure.d-md-none
-            img(src="@/assets/curso/temas/t2/infografia-1.png").w-100
+          figure
+            img(src="@/assets/curso/temas/t2/infografia-1.png").w-100.d-block.d-md-none
           .d-md-none
             p
               b Abanico plano.
