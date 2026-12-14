@@ -218,7 +218,7 @@
 
     .row.align-items-center.mt-4(data-aos="fade-down")
       .col-lg-8.mb-4.mb-lg-0
-        AcordionA.acordion--cf15(tipo="a")
+        AcordionA.acordion--cf15(tipo="b")
           .row(titulo="Informe de ejecución")
             .col-12
               p.mb-0 Se utiliza al cerrar la jornada para dejar claro qué parte de la labor se completó y qué quedó pendiente. Si la aplicación se interrumpió por un cambio en la dirección del viento, el informe identifica hasta qué punto se trató el lote y qué franja se debe retomar. Esta precisión ayuda a continuar el trabajo sin repetir la aplicación en sectores ya tratados.
