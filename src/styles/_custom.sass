@@ -206,3 +206,157 @@ figcaption
 
   
  
+//- TABLAS. El kit deja el `thead` en su gris; el XD lo pinta #FFE8CE con una barra superior de
+//- 5 px #FEB241, las filas impares #F6F6F6 y los divisores grises SOLO en el cuerpo.
+.tabla-a.tabla--cf15
+  thead
+    border-top: solid 5px $color-acento-contenido
+    background-color: $color-acento-contenido-vc
+    color: $color-sistema-texto
+  th
+    border: none
+    padding: 14px 20px
+    text-align: center
+  td
+    border: none
+    border-right: solid 1px #AFAFAF
+    padding: 17px 20px
+    &:last-child
+      border-right: none
+  tbody tr:nth-child(odd)
+    background-color: $color-sistema-h
+  tbody tr:nth-child(even)
+    background-color: $white
+
+//- El reparto de columnas se mide en los DIVISORES del PDF (`cols_tabla.py`), no se hereda de
+//- otra tabla. Tabla 1 (pag. 3): 21,2 / 40,1 / 38,7. Tabla 2: 18,2 / 25,2 / 26,2 / 30,3.
+.tabla--3col
+  th, td
+    &:nth-child(1)
+      width: 21.2%
+    &:nth-child(2)
+      width: 40.1%
+    &:nth-child(3)
+      width: 38.7%
+.tabla--4col
+  th, td
+    &:nth-child(1)
+      width: 18.2%
+    &:nth-child(2)
+      width: 25.2%
+    &:nth-child(3)
+      width: 26.2%
+    &:nth-child(4)
+      width: 30.3%
+
+//- Marco de las figuras: el XD deja 36 px entre el borde del recuadro y la imagen
+//- (recuadro 1020x560, imagen 948x488).
+.marco-figura
+  padding: 36px
+
+//- Bloque «Para reflexionar»: 1020x175 con el cuadro del icono de 84 px a la izquierda.
+.bloque-reflexion
+  display: flex
+  align-items: stretch
+  background-color: $color-primario-vo
+  color: $white
+  p, b, strong
+    color: $white
+  &__icono
+    flex: 0 0 84px
+    background-color: $color-primario
+    display: flex
+    align-items: center
+    justify-content: center
+    figure
+      margin: 0
+  &__texto
+    flex: 1 1 auto
+
+//- Rotulo del «Ejemplo aplicado»: barra de 33 px del verde oscuro con el texto en blanco.
+.etiqueta-oscura
+  display: inline-block
+  background-color: $color-primario-vo
+  padding: 4px 12px
+  p, b
+    color: $white
+
+//- Vineta de imagen: el XD dibuja un brote en lugar del glifo del kit.
+.vineta-img
+  width: 15px
+  margin-right: 7px
+  position: relative
+  top: 4px
+  display: inline-block
+
+//- Panel de la linea de tiempo del 1.1: el fondo es el grupo enmascarado del XD (1228x422,
+//- radio 24) y el contenido va encima.
+.fondo-linea-tiempo
+  background-image: url(../assets/curso/temas/t1/fondo-linea-tiempo.png)
+  background-size: cover
+  background-position: center
+  border-radius: 24px
+
+//- `LineaTiempoC` del kit pinta los puntos y la linea activa con `$color-acento-contenido` y
+//- deja los botones blancos con el borde gris. El XD los pinta con el acento de botones
+//- (#982C03) y el boton relleno con el chevron blanco.
+.linea-tiempo-c--cf15
+  .linea-tiempo-c__header__btn--left,
+  .linea-tiempo-c__header__btn--right
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+    i
+      color: $white
+  .linea-tiempo-c__header__item--active,
+  .linea-tiempo-c__header__item--before
+    .linea-tiempo-c__header__item__line-container
+      &:before, &:after
+        background-color: $color-acento-botones
+    .linea-tiempo-c__header__item__dot
+      border-color: $color-acento-botones
+      &:after
+        background-color: $color-acento-botones
+
+//- Los botones de los slider van en el acento de botones, no en el gris del kit.
+.slyder--cf15
+  .slyder__btn
+    background-color: $color-acento-botones
+    i
+      color: $white
+
+//- FILA DE TARJETAS PEGADAS. `.tarjeta--container` no tiene estilos en el kit (es un gancho
+//- vacio): el radio de 20 de las esquinas EXTERIORES se pone aqui, leido del rect del XD
+//- (`r=[20,0,0,20]` en la primera y su simetrica en la ultima).
+.tarjeta--container
+  overflow: hidden
+  border-radius: 20px
+  //- Y las tarjetas NO miden lo mismo: se miden los rects del XD, no se asume un reparto igual.
+  //- Fila de 4 del 1.1 (pag. 3, y=1357): 299 / 315 / 315 / 301 sobre 1230.
+  //- Fila de 3 del 1.4 (y=6878):        405 / 419 / 405 sobre 1229.
+  @media screen and (min-width: $bp-min-md)
+    &--4 > div
+      &:nth-child(1)
+        flex: 0 0 24.3%
+      &:nth-child(2), &:nth-child(3)
+        flex: 0 0 25.6%
+      &:nth-child(4)
+        flex: 0 0 24.5%
+    &--3 > div
+      &:nth-child(1), &:nth-child(3)
+        flex: 0 0 33%
+      &:nth-child(2)
+        flex: 0 0 34%
+
+//- BLOQUE «EJEMPLO APLICADO» (se repite en casi todos los temas). Medido en el XD (pag. 3,
+//- y=7451): ilustracion de 394 y panel de 629 sobre los 1020 de la columna, o sea 38,6 % y
+//- 61,4 %, que no es ningun 5/7 de Bootstrap; y el panel deja 40 px de margen, no los 24 del
+//- `p-4`, que es lo que hace que el parrafo rompa a los 548 px que marca el `frame.width`.
+.fila-ejemplo
+  @media screen and (min-width: $bp-min-lg)
+    > div:first-child
+      flex: 0 0 38.6%
+      max-width: 38.6%
+    > div:last-child
+      flex: 0 0 61.4%
+      max-width: 61.4%
+      padding: 40px
