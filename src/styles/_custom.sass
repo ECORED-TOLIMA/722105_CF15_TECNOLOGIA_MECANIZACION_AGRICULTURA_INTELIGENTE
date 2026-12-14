@@ -427,3 +427,21 @@ figcaption
 .imagen-infografica--cf15
   .img-infografica__item
     width: 8.1%
+
+//- Tablas 4 y 5 (pag. 5): 13,0 / 30,5 / 26,2 / 30,2, medido en los divisores del PDF.
+.tabla--4col-b
+  th, td
+    &:nth-child(1)
+      width: 13%
+    &:nth-child(2)
+      width: 30.5%
+    &:nth-child(3)
+      width: 26.2%
+    &:nth-child(4)
+      width: 30.2%
+
+//- `.tarjeta-avatar` del kit deja la tarjeta en `inline-block`: sin el 100 % la mas corta de
+//- una fila queda estrecha.
+.tarjeta-avatar
+  > .tarjeta
+    width: 100%
