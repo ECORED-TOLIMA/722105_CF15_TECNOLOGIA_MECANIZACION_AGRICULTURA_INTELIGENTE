@@ -191,7 +191,7 @@
             .tarjeta.color-primario.p-3(x="42.2%" y="27.5%" numero="+")
               .h5.mb-2 Cono hueco
               p.mb-0 Concentra la descarga en el perímetro de un cono. Se utiliza en determinadas aplicaciones dirigidas al follaje y es frecuente en equipos asistidos por aire. La elección depende de la cobertura requerida y de las condiciones de uso del producto.
-            .tarjeta.color-primario.p-3(x="70.6%" y="36.6%" numero="+")
+            .tarjeta.color-primario.p-3(x="68.6%" y="36.6%" numero="+")
               .h5.mb-2 Inducción de aire
               p.mb-0 Incorpora aire al flujo y suele generar gotas más gruesas que una boquilla convencional comparable, dentro de las condiciones de trabajo del modelo. Se considera cuando se busca reducir la proporción de gotas finas susceptibles a la deriva y se puede mantener la cobertura requerida.
           figure.d-md-none

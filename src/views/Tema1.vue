@@ -29,7 +29,7 @@
           p.mb-0 La elección de un agroinsumo parte de la necesidad identificada en el cultivo o en el suelo. Cada grupo cumple una función distinta. Reconocer esas diferencias permite relacionar el producto con el resultado que se espera obtener en el lote.
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
-      .col-lg-8
+      .col-lg-9
         .bg-1.r-18.px-3.py-1.text-center
           p.mb-0 Los siguientes grupos ilustran cómo se relaciona la finalidad de cada agroinsumo con una decisión en campo:
 

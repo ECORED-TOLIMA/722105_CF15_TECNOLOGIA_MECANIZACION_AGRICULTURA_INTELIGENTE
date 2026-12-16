@@ -92,18 +92,41 @@
             template(v-slot:imagen)
               figure
                 img(src="@/assets/curso/temas/t5/infografia-1.png").w-100.d-none.d-md-block
-            .tarjeta.color-primario.p-3(x="42.7%" y="18.5%" numero="+")
+            .tarjeta.color-primario.p-3(x="43.7%" y="18.5%" numero="+")
               .h5.mb-2 Mapa de prescripción
               p.mb-0 Asigna una dosis de agroinsumo a cada zona a partir del diagnóstico y de la recomendación agronómica. El archivo se carga en la terminal para que el controlador relacione la posición del equipo con la dosis correspondiente. Así, dos sectores con diferentes necesidades de fertilización pueden recibir cantidades distintas por hectárea.
-            .tarjeta.color-primario.p-3(x="75.2%" y="41.5%" numero="+")
+            .tarjeta.color-primario.p-3(x="72.2%" y="41.5%" numero="+")
               .h5.mb-2 Sensores en campo
               p.mb-0 Registran características del suelo o del cultivo mientras el equipo avanza. El sistema interpreta cada lectura mediante una regla previamente configurada y la convierte en una dosis. Para que el ajuste responda a la necesidad del cultivo, la regla debe relacionar la característica medida con el insumo que se va a aplicar.
-            .tarjeta.color-primario.p-3(x="15%" y="80%" numero="+")
+            .tarjeta.color-primario.p-3(x="15%" y="77%" numero="+")
               .h5.mb-2 Mapa de diagnóstico
               p.mb-0 Representa cómo cambia una característica dentro del lote, como el nivel de un nutriente o el vigor del cultivo. Ayuda a identificar sectores con valores similares y a seleccionar puntos donde conviene realizar un muestreo adicional. Sus datos sirven de base para determinar si las diferencias justifican un manejo por zonas.
           figure.d-md-none
             img(src="@/assets/curso/temas/t5/infografia-1-movil.png" alt="Infografía de los recursos que permiten dosificar según la variabilidad espacial: mapa de diagnóstico, mapa de prescripción y sensores en campo, señalados sobre la representación de un lote y acompañados de su descripción.").w-100
-    p.mt-4(data-aos="fade-down") Un sistema de dosificación a tasa variable combina datos del lote o del cultivo con un mecanismo capaz de modificar la descarga durante el recorrido. En un sistema basado en mapas, el controlador relaciona la posición del equipo con la zona del mapa de prescripción y solicita la dosis asignada. En un sistema basado en sensores, utiliza mediciones tomadas en campo para determinar la dosis en el momento. Los sistemas combinados emplean ambas fuentes de información.
+
+
+    .row.align-items-center.justify-content-center
+      .col-lg-10
+        .row.justify-content-center.mt-4
+          .col-lg-12(data-aos="fade-down")
+            .row.d-flex.align-items-center.bg-7(data-aos="fade-right")
+              .col-lg-auto.pe-lg-0.mb-4.mb-xl-0.d-flex.d-none.d-lg-block
+                figure.m-0.p-0.w-100.h-100.d-flex
+                  img(src='@/assets/curso/temas/t5/1.svg', alt='', class="w-100 h-100 object-fit-cover", style="margin-left:-10px")
+              .col-lg
+                .etiqueta-acento.mb-3
+                  p.mb-0
+                    b Ejemplo aplicado sobre distribución del fertilizante por zonas
+                p.mb-0 Un lote de 5 ha presenta dos zonas con recomendaciones diferentes para un mismo fertilizante. La zona A comprende 2 ha y tiene una dosis prevista de 100 kg/ha, mientras que la zona B comprende 3 ha y requiere 150 kg/ha. Con estas recomendaciones se calculan 200 kg para la zona A y 450 kg para la zona B, para un total de 650 kg.
+
+        p.mt-4 Una dosis fija de 130 kg/ha también consumiría 650 kg en todo el lote, aunque entregaría 30 kg/ha más de lo previsto en la zona A y 20 kg/ha menos en la zona B. El ejemplo muestra por qué la cantidad total utilizada y su distribución dentro del lote deben verificarse por separado.
+
+    separador
+    #t_5_3.titulo-segundo.color-acento-contenido
+      h2 5.3. Concepto, tipos y componentes de los sistemas de dosificación a tasa variable
+
+
+    p.mt-4(data-aos="fade-down") Un sistema de dosificación a tasa variable combina datos del lote o del cultivo con un mecanismo capaz de modificar la descarga durante el recorrido. En un sistema basado en mapas, el controlador relaciona la posición del equipo con la zona del mapa de prescripción y solicita la dosis asignada. En un sistema basado en sensores, utiliza mediciones tomadas en campo para determinar la dosis en el momento. Los sistemas combinados pueden integrar una prescripción previa y mediciones durante la operación, según la configuración del equipo.
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
       .col-lg-10

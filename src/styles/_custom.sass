@@ -291,6 +291,19 @@ figcaption
   top: 4px
   display: inline-block
 
+//- Sangria francesa de las listas con vineta de imagen: el texto va en su propia caja, con el
+//- ancho que queda (15 del brote + 7 de margen), para que el salto de linea caiga exactamente
+//- bajo la PRIMERA LETRA de la primera fila y no bajo la vineta. El `vertical-align: top` es
+//- solo del `span`: la imagen sigue en la linea base, asi que el brote no se mueve.
+//- El selector repite `.lista-ul li >` para ganarle en especificidad al `margin-right: 5px`
+//- que el kit le pone al primer `span` del `li` (ese margen sobra aqui y, sin anularlo, el
+//- texto no cabe en la fila de la vineta y cae entero debajo).
+.lista-ul li > .vineta-img + span
+  display: inline-block
+  width: calc(100% - 22px)
+  vertical-align: top
+  margin-right: 0
+
 //- Panel de la linea de tiempo del 1.1: el fondo es el grupo enmascarado del XD (1228x422,
 //- radio 24) y el contenido va encima.
 .fondo-linea-tiempo
