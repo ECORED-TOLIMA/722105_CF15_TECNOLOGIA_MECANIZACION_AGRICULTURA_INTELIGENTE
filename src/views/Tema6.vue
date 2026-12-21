@@ -218,13 +218,6 @@
           .bg-3.marco-figura.d-none.d-md-block
             img(src="@/assets/curso/temas/t6/figura-10.png" alt="Figura 10. Evaluación de la distribución transversal en un banco de patrones, que muestra a una trabajadora registrando los niveles de agua recogidos bajo una barra con boquillas. Los canales inclinados de la mesa conducen el agua hacia recipientes individuales.").w-100
 
-    .row.justify-content-center.align-items-start.mt-4(data-aos="fade-down")
-      .col-auto
-        figure
-          img(src="@/assets/curso/temas/t6/icono-6.svg" style="width: 84px")
-      .col-lg-9
-        p.mb-0 Una prueba estacionaria puede indicar que la barra distribuye el líquido de manera regular y, aun así, quedar una franja con poca cobertura durante el recorrido. En el siguiente documento se comparan dos pasadas de prueba con agua, se identifica dónde se produjo la diferencia y se comprueba si ajustar la separación entre recorridos mejora la cobertura:
-
     .tarjeta.bg-11.p-4.mt-4
       .row.justify-content-around.align-items-center
         .col-auto
