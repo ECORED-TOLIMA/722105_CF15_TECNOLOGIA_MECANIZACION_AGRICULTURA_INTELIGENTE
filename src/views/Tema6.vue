@@ -225,9 +225,20 @@
       .col-lg-9
         p.mb-0 Una prueba estacionaria puede indicar que la barra distribuye el líquido de manera regular y, aun así, quedar una franja con poca cobertura durante el recorrido. En el siguiente documento se comparan dos pasadas de prueba con agua, se identifica dónde se produjo la diferencia y se comprueba si ajustar la separación entre recorridos mejora la cobertura:
 
-    figure.mt-4(data-aos="fade-down")
-      .video
-        iframe(width="560" height="315" src="https://www.youtube.com/embed/vdPrCjWJSHo?si=X4NxENRo3LLXAua_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+    .tarjeta.bg-11.p-4.mt-4
+      .row.justify-content-around.align-items-center
+        .col-auto
+          img(src="@/assets/curso/temas/t6/1.svg", style="width: 66px")
+        .col
+          .row.justify-content-between.align-items-center
+            .col.mb-3.mb-sm-0
+              h4.mb-1(style="color: #000000 !important") ¿Por qué quedó una franja con poca cobertura? 
+              p.text-small.mb-0 Una prueba estacionaria puede indicar que la barra distribuye el líquido de manera regular y, aun así, quedar una franja con poca cobertura durante el recorrido. En el siguiente documento se comparan dos pasadas de prueba con agua, se identifica dónde se produjo la diferencia y se comprueba si ajustar la separación entre recorridos mejora la cobertura.
+    
+            .col-sm-auto
+              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_franja_con_poca_cobertura.pdf')" target="_blank")
+                span.text-black Descargar
+                i.fas.fa-file-download.text-black
 
     Separador
 
