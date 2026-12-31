@@ -362,7 +362,7 @@
     Separador
 
     #t_1_5.titulo-segundo.color-acento-contenido(data-aos="fade-right")
-      h2 1.5. Vías de exposición, técnicas de manejo y protección personal
+      h2 1.5 Almacenamiento de agroinsumos y manejo de envases
 
     p.mt-4(data-aos="fade-down") El almacenamiento debe conservar la identificación y el estado de los productos durante el tiempo que permanecen en la bodega. Para ello se mantienen en sus envases originales, bien cerrados y con la etiqueta legible. El área se organiza con ventilación, acceso controlado y separación respecto de alimentos, bebidas, alimento para animales y fuentes de agua.
 
